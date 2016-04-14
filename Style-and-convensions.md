@@ -71,4 +71,14 @@ The legend converted to an anchor thanks to the [slugify function](#slugify-func
 
 ### API
 
-**TODO**
+API blocks can be created following this pattern:
+
+```
+%api "anchor"
+
+content
+
+%end
+```
+
+The API anchor can be used to refer this API in particular.
