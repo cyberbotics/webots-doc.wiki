@@ -9,6 +9,14 @@ http://showdownjs.github.io/demo/
 
 ## Anchors
 
+### Which objects have an anchor?
+
+**TODO**
+
+### Slugify function
+
+
+
 
 ## Extensions
 
@@ -16,7 +24,7 @@ Some extensions have been written to manage particular cases.
 
 ### Variables
 
-Dynamic variables can be used, thanks to the following pattern:
+Dynamic variables can be used following this pattern:
 
 `{{ variableName }}`
 
@@ -48,5 +56,19 @@ is converted to:
 
 ### Figures
 
+Figures with legends can be used following this pattern:
+
+```
+%figure "My legend."
+
+![my image](path/to/my/image.png)
+
+%end
+```
+
+The legend converted to an anchor thanks to the [slugify function](#slugify-function) (e.g. `#my-legend` is a valid anchor here)
+
+
 ### API
 
+**TODO**
