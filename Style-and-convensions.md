@@ -18,7 +18,7 @@ Some extensions have been written to manage particular cases.
 
 Dynamic variables can be used, thanks to the following pattern:
 
-``{{ variableName }}```
+`{{ variableName }}`
 
 The supported variables are:
 
@@ -39,15 +39,12 @@ The supported variables are:
 
 For example:
 
-```
-{{webots.version.major}}.{{webots.version.minor}}.{{webots.version.bugfix}}
-```
+`{{webots.version.major}}.{{webots.version.minor}}.{{webots.version.bugfix}}`
 
 is converted to:
 
-```
-8.4.1
-```
+`8.4.1`
+
 
 ### Figures
 
