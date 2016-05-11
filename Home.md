@@ -1,4 +1,4 @@
-* [Style and convensions](/omichel/webots-doc/wiki/Style-and-convensions/)
+* [Style and conventions](/omichel/webots-doc/wiki/Style-and-conventions/)
 * [Workflow](/omichel/webots-doc/wiki/Workflow/)
 
 
