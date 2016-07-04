@@ -7,6 +7,21 @@ All the common Markdown features are supported. Showdown is used to convert Mark
 http://showdownjs.github.io/demo/
 
 
+## Noteworthy Markdown features
+
+### Highlighted code in quotes
+
+The following syntax allows to integrate highlighted code in a quote:
+
+```markdown
+> my quote
+
+> ```python
+> import sys
+> ```
+```
+
+
 ## Anchors
 
 ### Which objects have an anchor?
