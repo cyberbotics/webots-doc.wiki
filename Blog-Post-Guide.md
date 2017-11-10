@@ -22,4 +22,17 @@ Today we're happy to announce the release of Webots 8.6.0. This new release brin
 
 This guarantees that the Blog CSS can position the element correctly on the blog post.
 
-As the blog feature set is extended, this Wiki page will be updated.
+Youtube videos can be embedded using this syntax: 
+```
+![youtube video](https://www.youtube.com/watch?v=S0k0cJb_Mus)
+```
+
+### Style Guide
+
+1. The page title should be done with an `h1` (i.e. "# Webots 2019c Released"). Section titles and further sub-titles should follow `h2`(##), `h3`(###) etc.
+
+2. Between each section that starts with an `h2`, a horizontal rule should be placed, like this: `---`
+
+3. Prefer either HTML5 video or YouTube videos to GIFs for animated content.
+
+4. Any screenshots should be of the highest quality & size possible. This includes enabling graphical features such as anti-aliasing, high-quality texture filtering, shadows etc. 
