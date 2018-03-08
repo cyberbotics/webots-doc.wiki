@@ -92,6 +92,33 @@ Figures with legends can be used following this pattern:
 
 The legend converted to an anchor thanks to the [slugify function](#slugify-function) (e.g. `#my-legend` is a valid anchor here)
 
+### Charts
+
+You can add [FlowCharts](https://mermaidjs.github.io/flowchart.html) and [Sequence Diagrams](https://mermaidjs.github.io/sequenceDiagram.html) with this pattern:
+```
+%chart
+graph TD
+    Start --> Stop
+%end
+```
+
+or:
+```
+%chart
+sequenceDiagram
+    Alice->>John: Hello John, how are you?
+    John-->>Alice: Great!
+%end
+```
+It is recommended to put your chart inside a figure:
+```
+%figure "This is an awesome chart!"
+%chart
+graph TD
+    Start --> Stop
+%end
+%end
+```
 
 ### API
 
